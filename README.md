@@ -144,7 +144,7 @@ duplicate rejection (case-insensitive), and validation of phone/email.
 
 - **Search returns full records.** This keeps selection snappy. A dedicated
   `GET /users/{id}` also exists for good REST hygiene, and the frontend calls it
-  on selection so the displayed card always sources its data from one place.   << verify
+  on selection so the displayed card always sources its data from one place.
 
 - **A few small touches** beyond the spec: an initials monogram fills the card's
   avatar gutter, cards can be removed on hover, and toasts auto-dismiss. The
