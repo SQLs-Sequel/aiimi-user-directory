@@ -1,0 +1,14 @@
+[
+  { "first_name": "David",    "last_name": "Jones",        "job_title": "Developer",                   "phone": "07789 543768", "email": "djones@test.com" },
+  { "first_name": "Lisa",     "last_name": "Holmes",       "job_title": "Development Lead",             "phone": "07756 896512", "email": "lholmes@test.com" },
+  { "first_name": "Alex",     "last_name": "Smith",        "job_title": "QA Lead",                      "phone": "07723 743289", "email": "asmith@test.com" },
+  { "first_name": "Kieran",   "last_name": "James",        "job_title": "Developer",                   "phone": "07898 654123", "email": "kjames@test.com" },
+  { "first_name": "Gavin",    "last_name": "Miles",        "job_title": "UX Designer",                  "phone": "07881 987554", "email": "gmiles@test.com" },
+  { "first_name": "Kathy",    "last_name": "Smith",        "job_title": "UX Lead",                      "phone": "07765 332287", "email": "ksmith@test.com" },
+  { "first_name": "Phil",     "last_name": "Walker",       "job_title": "Senior QA",                    "phone": "07889 984447", "email": "pwalker@test.com" },
+  { "first_name": "Rebecca",  "last_name": "Bates",        "job_title": "Product Development Manager",  "phone": "07798 548733", "email": "rbates@test.com" },
+  { "first_name": "Hayley",   "last_name": "Walker-Smith", "job_title": "Developer",                   "phone": "07888 932145", "email": "hwalker@test.com" },
+  { "first_name": "Alexis",   "last_name": "Crawley",      "job_title": "DevOps Engineer",              "phone": "07778 667412", "email": "acrawley@test.com" },
+  { "first_name": "David",    "last_name": "Gold",         "job_title": "DevOps Engineer",              "phone": "07768 479563", "email": "dgold@test.com" },
+  { "first_name": "Phillipa", "last_name": "Walker",       "job_title": "QA Lead",                      "phone": "07775 357951", "email": "pwalker2@test.com" }
+]
