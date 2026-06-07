@@ -13,7 +13,7 @@ Built for the aiimi technical assessment.
 
 ## Quick start
 
-You'll need **Python 3.12+** and **Node 18+**. Run the backend and frontend in
+You'll need **Python 3.11+** and **Node 18+**. Run the backend and frontend in
 two terminals.
 
 ### 1. Backend (port 8000)
