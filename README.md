@@ -43,6 +43,7 @@ no CORS configuration is needed in development.
 ---
 
 ## Project structure
+```
 aiimi-user-directory/
 ├── backend/
 │   ├── app/
@@ -72,7 +73,7 @@ aiimi-user-directory/
 │   └── useToasts.ts
 └── styles/
 └── main.scss    # Design tokens + reset + transitions
-
+```
 ---
 
 ## Requirements
